@@ -176,6 +176,8 @@ The schema minimizes redundancy while maintaining flexibility and scalability.
 ## Entity Relationship Diagram
 
 The complete ERD is included in this repository.
+<img width="1036" height="780" alt="image" src="https://github.com/user-attachments/assets/a69fb7e9-9175-4074-ab95-200adc99985c" />
+
 
 ---
 
